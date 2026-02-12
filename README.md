@@ -62,7 +62,7 @@ Langkah-langkah
 
 Clone Repository
 
-git clone [https://github.com/MuhRidwaan/tanam-care-backend.git](https://github.com/MuhRidwaan/tanam-care-backend.git)
+git clone [https://github.com/Alfan-svg/tanam-care-backend.git](https://github.com/Alfan-svg/tanam-care-backend.git)
 cd tanam-care-backend
 
 Install Dependencies
